@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartPicks Hub — Honest Reviews & Curated Digital Tools</title>
+  <meta name="description" content="Independent reviews, software comparisons, and curated digital guides across home DIY, AI productivity, and wellness." />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">SmartPicks Hub</a>
+      <nav>
+        <a href="/">Reviews</a>
+        <a href="/links.html">Quick Deals</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Practical Reviews & Curated Digital Solutions</h1>
+      <p>Clear, no-nonsense breakdowns of tools, guides, and resources tested for real-world results.</p>
+      <div class="filter-bar" id="filters">
+        <button class="filter-btn active" data-cat="all">All Categories</button>
+        <button class="filter-btn" data-cat="home-diy">Home, Garden & Off-Grid</button>
+        <button class="filter-btn" data-cat="ai-tools">AI & Online Business</button>
+        <button class="filter-btn" data-cat="wellness-nutrition">Wellness & Nutrition</button>
+        <button class="filter-btn" data-cat="guides-resources">Practical Guides</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="articles-grid" class="grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 SmartPicks Hub. Independent Editorial & Affiliate Disclosure.</p>
+    </div>
+  </footer>
+
+  <script>
+    let allArticles = [];
+
+    function render(cat) {
+      const grid = document.getElementById('articles-grid');
+      const filtered = cat === 'all' ? allArticles : allArticles.filter(a => a.category === cat);
+      if (!filtered.length) {
+        grid.innerHTML = '<p class="empty">New reviews publishing soon in this category.</p>';
+        return;
+      }
+      grid.innerHTML = filtered.map(a => `
+        <article class="card">
+          <span class="pill">${a.category_name}</span>
+          <h2><a href="/articles/${a.slug}.html">${a.title}</a></h2>
+          <p>${a.summary}</p>
+          <div class="card-footer">
+            <span>${a.date_human}</span>
+            <a href="/articles/${a.slug}.html" class="read-link">Read Review →</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    fetch('/published.json')
+      .then(r => r.json())
+      .then(data => {
+        allArticles = data;
+        render('all');
+      });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.dataset.cat);
+      });
+    });
+  </script>
+</body>
+</html>
