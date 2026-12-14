@@ -63,7 +63,7 @@ Requirements:
 6. Length: ~900 to 1,100 words.
 """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
     )
     content = response.text.strip()
@@ -278,3 +278,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
