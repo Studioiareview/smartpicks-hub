@@ -1,0 +1,123 @@
+{
+  "site_name": "SmartPicks Hub",
+  "site_url": "https://smartpicks-hub.altum.workers.dev",
+  "tagline": "Independent Reviews, Software & Curated Digital Guides",
+  "categories": {
+    "home-diy": "Home, Garden & Off-Grid",
+    "ai-tools": "AI & Online Business",
+    "wellness-nutrition": "Wellness & Nutrition",
+    "guides-resources": "Practical Guides"
+  },
+  "offers": [
+    {
+      "id": "systeme-io",
+      "category": "ai-tools",
+      "name": "Systeme.io All-in-One Funnel & Email Builder",
+      "badge": "Best Free-Forever Tool",
+      "price_label": "Free Plan / Paid from $27/mo",
+      "summary": "Build sales funnels, automate email sequences, and launch digital products without paying for multiple expensive tools.",
+      "affiliate_url": "https://systeme.io/?sa=sa0288769627ce3555931cb903c497a7a88fc02e13",
+      "cta_text": "Create Your Free Systeme.io Account →"
+    },
+    {
+      "id": "chatgpt-870-prompts",
+      "category": "ai-tools",
+      "name": "870+ ChatGPT Prompts for Affiliate & Digital Marketing",
+      "badge": "Instant Workflow",
+      "price_label": "One-Time Digital Download",
+      "summary": "Ready-to-use prompt library engineered to write high-converting reviews, emails, and social content in minutes.",
+      "affiliate_url": "https://heikoboos.com/870-chatgpt-prompts-for-affiliate-marketing-2#aff=jessicapadua6339427",
+      "cta_text": "Get Instant Access to All 870 Prompts →"
+    },
+    {
+      "id": "ai-profit-sniper",
+      "category": "ai-tools",
+      "name": "AI Profit Sniper Automation System",
+      "badge": "Trending AI Tool",
+      "price_label": "One-Time Access",
+      "summary": "Step-by-step AI workflow designed to streamline content creation and digital traffic generation.",
+      "affiliate_url": "https://www.aiprofitsniper.com/dindex1.html#aff=jessicapadua6339427",
+      "cta_text": "Watch the Official Demo →"
+    },
+    {
+      "id": "independent-backyard",
+      "category": "home-diy",
+      "name": "The Independent Backyard: Self-Reliant Home & Garden Guide",
+      "badge": "Top Home Pick",
+      "price_label": "Digital + Print Guide",
+      "summary": "Practical blueprints and step-by-step systems to turn any backyard into a productive, self-sustaining space.",
+      "affiliate_url": "https://independentbackyard.com/my-book/#aff=jessicapadua6339427",
+      "cta_text": "Explore The Independent Backyard →"
+    },
+    {
+      "id": "medicinal-seed-kit",
+      "category": "home-diy",
+      "name": "Medicinal Garden Seed Kit & Herbal Reference Guide",
+      "badge": "Pinterest Favorite",
+      "price_label": "Complete Starter Kit",
+      "summary": "Grow 10 essential medicinal herbs right in your backyard with a complete planting and preparation manual.",
+      "affiliate_url": "https://medicinalseedkit.com/kit/#aff=jessicapadua6339427",
+      "cta_text": "See What's Inside the Seed Kit →"
+    },
+    {
+      "id": "us-water-revolution",
+      "category": "home-diy",
+      "name": "US Water Revolution: Home Water Independence System",
+      "badge": "DIY Off-Grid",
+      "price_label": "Digital Blueprint",
+      "summary": "Step-by-step guide to building an affordable home water generation and filtration backup system.",
+      "affiliate_url": "https://uswaterrevolution.com/#aff=jessicapadua6339427",
+      "cta_text": "Learn How the System Works →"
+    },
+    {
+      "id": "smoothie-diet",
+      "category": "wellness-nutrition",
+      "name": "The Smoothie Diet: 21-Day Rapid Weight Loss & Detox Program",
+      "badge": "#1 Wellness Seller",
+      "price_label": "$47 Complete Digital Program",
+      "summary": "Structured 21-day meal replacement smoothie schedule with shopping lists and prep guides for steady energy and weight management.",
+      "affiliate_url": "https://official.smoothiediet.com/#aff=jessicapadua6339427",
+      "cta_text": "See the 21-Day Smoothie Schedule →"
+    },
+    {
+      "id": "advanced-amino",
+      "category": "wellness-nutrition",
+      "name": "Advanced Amino Formula (Muscle & Strength Support)",
+      "badge": "Top Rated Formula",
+      "price_label": "Multi-Bottle Packages",
+      "summary": "Essential amino acid blend formulated to support lean muscle maintenance, recovery, and daily physical vitality.",
+      "affiliate_url": "https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=jessicapadua6339427",
+      "cta_text": "Check Official Ingredient Label & Pricing →"
+    },
+    {
+      "id": "advanced-mitochondrial",
+      "category": "wellness-nutrition",
+      "name": "Advanced Mitochondrial Formula (Daily Energy & Stamina)",
+      "badge": "Editor's Pick",
+      "price_label": "Official Store Discount",
+      "summary": "Targeted cellular energy nutrients designed to combat afternoon fatigue and support healthy aging.",
+      "affiliate_url": "https://www.advancedbionutritionals.com/DS24/Advanced-Mitochondrial/Too-Tired-To-Enjoy-It/HD.htm#aff=jessicapadua6339427",
+      "cta_text": "View Clinical Overview & Pricing →"
+    },
+    {
+      "id": "advanced-memory",
+      "category": "wellness-nutrition",
+      "name": "Advanced Memory Formula (Focus & Cognitive Clarity)",
+      "badge": "Brain Health",
+      "price_label": "Official Store Discount",
+      "summary": "Nootropic and herbal nutrient complex formulated to support mental sharpness, recall, and daily concentration.",
+      "affiliate_url": "https://www.advancedbionutritionals.com/DS24/Advanced-Memory/Nobel-Prize-Winning-Memory-Breakthroughs/HD.htm#aff=jessicapadua6339427",
+      "cta_text": "Explore the Official Formula →"
+    },
+    {
+      "id": "us-immigration-guide",
+      "category": "guides-resources",
+      "name": "Complete US Immigration & Visa Step-by-Step Guide",
+      "badge": "Practical Handbook",
+      "price_label": "Instant Digital Access",
+      "summary": "Clear, structured walkthrough of US visa pathways, documentation checklists, and common application mistakes to avoid.",
+      "affiliate_url": "https://www.publishmint.site/funnels/US-immigration#aff=jessicapadua6339427",
+      "cta_text": "Access the US Immigration Guide →"
+    }
+  ]
+}
